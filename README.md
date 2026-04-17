@@ -1,4 +1,4 @@
-# Association Mabqawalo
+# Connectevent
 
 ## 📌 Description
 Connectevent is a web application built with Spring Boot and JavaScript that helps manage the activities of an association.
